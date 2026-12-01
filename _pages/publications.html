@@ -3,10 +3,6 @@ layout: archive
 title: "Publications"
 permalink: /publications/
 author_profile: true
-featured_publications:
-  - /publication/2026-06-10-domain-adaptation-autonomous-systems
-  - /publication/2026-01-29-paper-title-curve
-  - /publication/2025-11-17-paper-title-drewm
 ---
 
 {% if site.author.googlescholar %}
@@ -15,13 +11,13 @@ featured_publications:
 
 {% include base_path %}
 
-{% for permalink in page.featured_publications %}
+{% for permalink in site.data.featured_publications %}
   {% assign post = site.publications | where: "permalink", permalink | first %}
   {% include archive-single.html %}
 {% endfor %}
 
 {% for post in site.publications reversed %}
-  {% unless page.featured_publications contains post.permalink %}
+  {% unless site.data.featured_publications contains post.permalink %}
     {% include archive-single.html %}
   {% endunless %}
 {% endfor %}
