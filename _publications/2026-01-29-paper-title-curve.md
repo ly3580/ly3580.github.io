@@ -4,7 +4,7 @@ collection: publications
 header:
   teaser: publications/curve-methodology.webp
 figure_alt: "CURVE framework (Figure 2): uncertainty-aware causal intervention and differentiable pruning produce a sparse scene graph for risk prediction."
-summary: "CURVE uses causal adjustment and uncertainty to identify which scene-graph relationships hold up when driving conditions change."
+keywords: [Scene Graphs, Causal Adjustment, Uncertainty]
 category: conferences
 permalink: /publication/2026-01-29-paper-title-curve
 excerpt: 'Out-of-Distribution Generalization, Robust Representation Learning, Uncertainty-Aware Learning, Scene Graphs, Autonomous Driving.'

@@ -269,9 +269,39 @@
   }
 
   .featured-paper__title {
-    margin: 0 0 0.35em;
-    font-size: 1.05em;
+    margin: 0.3em 0 0;
+    font-size: 1.1em;
     line-height: 1.35;
+
+    a {
+      color: var(--global-text-color);
+      text-decoration: none;
+      &:hover, &:focus-visible { text-decoration: underline; }
+    }
+  }
+
+  .featured-paper__venue {
+    margin: 0;
+    font-size: 0.8em;
+    font-weight: 600;
+  }
+
+  .featured-paper__keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3em 0.45em;
+    list-style: none;
+    margin: 0.65em 0;
+    padding: 0;
+
+    li {
+      margin: 0;
+      padding: 0.2em 0.6em;
+      border-radius: $border-radius;
+      background: rgba(75, 145, 158, 0.12);
+      font-size: 0.76em;
+      line-height: 1.4;
+    }
   }
 
   p, details { margin: 0.4em 0 0; font-size: 0.9em; }
