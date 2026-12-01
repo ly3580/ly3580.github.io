@@ -8,6 +8,7 @@ author_profile: true
 {% include base_path %}
 
 ## Scholarships
+* **National Scholarship** (Graduate), 2025–2026 academic year.
 * **National Scholarship** (Undergraduate), Ministry of Education of China, 2023.
 * **Presidential Scholarship**, Nanjing University of Information Science and Technology, 2023.
 
