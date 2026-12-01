@@ -1,6 +1,10 @@
 ---
 title: "Domain Adaptation for Autonomous Systems: Linking Transfer Bottlenecks to Knowledge Mechanisms"
 collection: publications
+header:
+  teaser: publications/domain-adaptation.webp
+figure_alt: "Graphical abstract linking three transfer bottlenecks to four kinds of knowledge used in domain adaptation."
+summary: "This survey connects distribution shift, semantic shift, and data scarcity to the types of knowledge that autonomous systems can transfer."
 category: manuscripts
 permalink: /publication/2026-06-10-domain-adaptation-autonomous-systems
 excerpt: 'Domain Adaptation, Autonomous Systems, Domain Shift, Knowledge Transfer, Negative Transfer.'

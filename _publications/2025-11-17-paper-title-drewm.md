@@ -1,6 +1,10 @@
 ---
 title: "DREWM: A Decision-Refined World Model for End-to-End Autonomous Driving"
 collection: publications
+header:
+  teaser: publications/drewm.webp
+figure_alt: "Method schematic illustrating several candidate driving trajectories and one selected after evaluating safety and comfort."
+summary: "DREWM combines a predictive world model with trajectory sampling, then evaluates candidate plans for safety and comfort."
 category: manuscripts
 permalink: /publication/2025-11-17-paper-title-drewm
 excerpt: 'End-to-End Autonomous Driving, Decision-Making, World Model.'

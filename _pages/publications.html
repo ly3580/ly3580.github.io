@@ -11,10 +11,7 @@ author_profile: true
 
 {% include base_path %}
 
-{% for permalink in site.data.featured_publications %}
-  {% assign post = site.publications | where: "permalink", permalink | first %}
-  {% include archive-single.html %}
-{% endfor %}
+{% include featured-publications.html heading="h2" show_citation=true %}
 
 {% for post in site.publications reversed %}
   {% unless site.data.featured_publications contains post.permalink %}

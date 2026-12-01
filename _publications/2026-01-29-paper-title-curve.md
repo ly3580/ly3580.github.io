@@ -1,6 +1,10 @@
 ---
 title: "CURVE: Learning Causality-Inspired Invariant Representations for Robust Scene Understanding via Uncertainty-Guided Regularization"
 collection: publications
+header:
+  teaser: publications/curve.webp
+figure_alt: "Figure 1 compares conventional scene representations with the sparse causal scene graph learned by CURVE."
+summary: "CURVE uses causal adjustment and uncertainty to identify which scene-graph relationships hold up when driving conditions change."
 category: conferences
 permalink: /publication/2026-01-29-paper-title-curve
 excerpt: 'Out-of-Distribution Generalization, Robust Representation Learning, Uncertainty-Aware Learning, Scene Graphs, Autonomous Driving.'

@@ -18,11 +18,6 @@ learning, domain-invariant abstractions, and robustness under distribution shift
 
 ## Select Publications
 
-<ul>
-{% for permalink in site.data.featured_publications %}
-{% assign paper = site.publications | where: "permalink", permalink | first %}
-<li><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a><br><em>{{ paper.venue }}</em></li>
-{% endfor %}
-</ul>
+{% include featured-publications.html heading="h3" %}
 
 [All publications]({{ '/publications/' | relative_url }})
