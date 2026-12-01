@@ -2,9 +2,6 @@
 {% for permalink in site.data.featured_publications %}
 {% assign paper = site.publications | where: "permalink", permalink | first %}
 <article class="featured-paper">
-  <a class="featured-paper__figure" href="{{ paper.header.teaser | prepend: '/images/' | relative_url }}">
-    <img src="{{ paper.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy">
-  </a>
   <div>
     <{{ include.heading }} class="featured-paper__title"><a href="{{ paper.url | relative_url }}">{{ paper.title }}</a></{{ include.heading }}>
     <p><em>{{ paper.venue }}</em> · {{ paper.date | date: "%Y" }}</p>
@@ -12,6 +9,9 @@
     <p><a href="{{ paper.paperurl }}">Paper</a>{% if paper.codeurl %} · <a href="{{ paper.codeurl }}">Code</a>{% endif %}</p>
     {% if include.show_citation %}<details><summary>Citation</summary><p>{{ paper.citation }}</p></details>{% endif %}
   </div>
+  <a class="featured-paper__figure" href="{{ paper.header.teaser | prepend: '/images/' | relative_url }}">
+    <img src="{{ paper.header.teaser | prepend: '/images/' | relative_url }}" alt="{{ paper.figure_alt | escape }}" loading="lazy">
+  </a>
 </article>
 {% endfor %}
 </div>

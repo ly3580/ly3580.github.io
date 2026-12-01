@@ -166,6 +166,8 @@ include:
   - _pages
   - files
 exclude:
+  - _publications/2025-11-17-paper-title-drewm.md
+  - images/publications/drewm.webp
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache
